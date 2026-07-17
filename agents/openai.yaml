@@ -1,6 +1,6 @@
 interface:
   display_name: "Napkin"
-  short_description: "Capture recurring repository lessons"
+  short_description: "Capture high-signal repository lessons"
   default_prompt: "Use $napkin to capture this recurring repository lesson."
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

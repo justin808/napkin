@@ -1,23 +1,23 @@
 ---
 name: napkin
-description: Capture or curate a recurring repository lesson only when the user explicitly invokes $napkin or asks to record, update, or migrate durable repo memory. Do not use for session startup, routine work, one-off status, or read-only analysis.
-disable-model-invocation: true
+description: Capture a durable repository lesson automatically after strong evidence such as a user correction that should govern future work, the same avoidable failure recurring, or a verified non-obvious repository constraint that would change future work. Do not trigger at session startup, during routine completion or read-only analysis, for transient status, or after a one-off failure. Also use when the user explicitly asks to record, update, or migrate durable repository memory.
 ---
 
 # Napkin
 
-Capture durable repository lessons without turning ordinary tasks into a memory-maintenance workflow.
+Capture high-signal repository lessons without turning ordinary tasks into a memory-maintenance workflow.
 
 ## Workflow
 
-1. Confirm the lesson is recurring, non-obvious, and likely to change future work. Do not store transient status, one-off failures, secrets, or facts already clear from the repository.
-2. Search the nearest applicable `AGENTS.md`, established runbooks, and existing lesson files for duplicates or contradictions.
-3. Use the narrowest durable location:
+1. Require strong evidence: a user correction that should govern future work, the same avoidable failure observed at least twice, or a verified non-obvious repository constraint likely to change future work. Do not infer a lesson from one failure.
+2. Capture at most one lesson per task. Skip silently when no trigger is met; do not perform a startup or routine closeout scan.
+3. Search the nearest applicable `AGENTS.md`, established runbooks, and existing lesson files for duplicates or contradictions.
+4. Use the narrowest durable location:
    - Put required agent behavior in the closest applicable `AGENTS.md`.
    - Put explanatory operational guidance in an established repository runbook.
-   - If neither exists and the user asked to capture the lesson, create `.agents/napkin/<short-slug>.md` with one lesson per file.
-4. Update an existing lesson instead of creating a duplicate. Remove or supersede a lesson only when current evidence shows it is wrong.
-5. Keep the change concise and report the exact destination.
+   - If neither exists, create `.agents/napkin/<short-slug>.md` with one lesson per file.
+5. Update an existing lesson instead of creating a duplicate. Remove or supersede a lesson only when current evidence shows it is wrong.
+6. State only the narrow rule supported by the evidence; do not invent stricter scope, timing, or exceptions. Keep the change concise and report the exact destination. When the active task is read-only or the lesson would introduce an unobserved policy, do not edit; report the proposed lesson instead.
 
 ## Lesson Format
 
