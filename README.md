@@ -51,6 +51,7 @@ Existing `.claude/napkin.md`, `.codex/napkin.md`, or `.Codex/napkin.md` files ar
 ## Design boundaries
 
 - Automatic activation is limited to strong evidence; no startup or routine closeout scans.
+- Implicit capture may join an already-authorized repository change, but it never creates or publishes standalone Git or GitHub work.
 - Capture at most one lesson per task and skip silently when no trigger is present.
 - Store recurring, evidence-backed lessons, not session logs.
 - Update duplicates and delete lessons that prove wrong.
